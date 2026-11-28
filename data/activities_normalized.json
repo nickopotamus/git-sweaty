@@ -28884,5 +28884,18 @@
     "start_date_local": "2026-11-26T14:36:00Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 34585.9,
+    "elevation_gain": 241.0,
+    "id": "21150042625",
+    "moving_time": 3612.0,
+    "name": "Zwift - TrainerRoad: Moose's Tooth -3",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T06:00:07Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
