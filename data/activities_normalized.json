@@ -28897,5 +28897,18 @@
     "start_date_local": "2026-11-28T06:00:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21175288059",
+    "moving_time": 5184.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T09:50:17Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
