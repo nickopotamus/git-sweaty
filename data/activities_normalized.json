@@ -28949,5 +28949,44 @@
     "start_date_local": "2026-12-03T06:11:20Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 9681.2,
+    "elevation_gain": 81.0,
+    "id": "21218205756",
+    "moving_time": 3281.0,
+    "name": "HM tempo intervals",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T18:45:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 8825.8,
+    "elevation_gain": 13.0,
+    "id": "21229096965",
+    "moving_time": 862.0,
+    "name": "Zwift - INEOS Grenadiers Virtual Training Camp | The Pre-Race Warm-up",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T18:40:16Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 21628.8,
+    "elevation_gain": 176.0,
+    "id": "21229436089",
+    "moving_time": 2141.0,
+    "name": "Zwift - Race: Club Ladder \ud83e\ude9c 18258",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T19:00:11Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
