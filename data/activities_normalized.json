@@ -29053,5 +29053,31 @@
     "start_date_local": "2026-12-08T14:37:23Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 5452.3,
+    "elevation_gain": 25.0,
+    "id": "21289380822",
+    "moving_time": 587.0,
+    "name": "Zwift - INEOS Grenadiers Virtual Training Camp | The Pre-Race Warm-up",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T19:14:21Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 44495.8,
+    "elevation_gain": 579.0,
+    "id": "21290233516",
+    "moving_time": 4521.0,
+    "name": "Zwift - Race: DIRT Racing Series - Rotini - Stage 4 - Snowman (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T19:32:16Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
