@@ -29092,5 +29092,18 @@
     "start_date_local": "2026-12-10T09:32:59Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 5320.7,
+    "elevation_gain": 61.0,
+    "id": "21317375661",
+    "moving_time": 1804.0,
+    "name": "Easy warm up run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T09:55:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
