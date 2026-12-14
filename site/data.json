@@ -15672,6 +15672,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 10,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -32094,6 +32101,15 @@
           "distance": 5320.7,
           "elevation_gain": 61.0,
           "moving_time": 1804.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21331116840"
+          ],
+          "count": 1,
+          "distance": 21104.6,
+          "elevation_gain": 211.0,
+          "moving_time": 5870.0
         }
       },
       "StandUpPaddling": {
@@ -34221,7 +34237,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:51:40.124332+00:00",
+  "generated_at": "2026-12-14T05:28:36.524214+00:00",
   "other_bucket": "OtherSports",
   "repo": "nickopotamus/git-sweaty",
   "source": "strava",
