@@ -29196,5 +29196,18 @@
     "start_date_local": "2026-12-19T16:31:08Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 28199.5,
+    "elevation_gain": 348.0,
+    "id": "21406507577",
+    "moving_time": 11787.0,
+    "name": "Almost the shortest morning",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-20T05:48:59Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
