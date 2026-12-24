@@ -29235,5 +29235,18 @@
     "start_date_local": "2026-12-23T05:45:31Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 32163.1,
+    "elevation_gain": 544.0,
+    "id": "21450575699",
+    "moving_time": 3545.0,
+    "name": "Zwift - TTT: WTRL Team Time Trial - Zone1 (FRAPPE)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T05:03:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
