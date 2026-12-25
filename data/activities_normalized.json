@@ -29248,5 +29248,31 @@
     "start_date_local": "2026-12-24T05:03:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 408.7,
+    "elevation_gain": 5.0,
+    "id": "21461164866",
+    "moving_time": 108.0,
+    "name": "Rushcliffe Parkrace Rage Quit",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T09:00:07Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 5014.5,
+    "elevation_gain": 55.0,
+    "id": "21461534769",
+    "moving_time": 1243.0,
+    "name": "Xmas 5k TT round the village",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T09:16:10Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
