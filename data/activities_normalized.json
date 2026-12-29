@@ -29287,5 +29287,18 @@
     "start_date_local": "2026-12-27T10:01:04Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 28184.9,
+    "elevation_gain": 356.0,
+    "id": "21495892365",
+    "moving_time": 11372.0,
+    "name": "Fatty in Mafates",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-28T09:03:14Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
