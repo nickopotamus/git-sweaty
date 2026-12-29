@@ -29300,5 +29300,18 @@
     "start_date_local": "2026-12-28T09:03:14Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 47057.5,
+    "elevation_gain": 12.0,
+    "id": "21505322348",
+    "moving_time": 4536.0,
+    "name": "Zwift - TrainerRoad: Anna",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-29T05:54:15Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
