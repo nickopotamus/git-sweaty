@@ -29313,5 +29313,18 @@
     "start_date_local": "2026-12-29T05:54:15Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 7206.0,
+    "elevation_gain": 70.0,
+    "id": "21518114657",
+    "moving_time": 2879.0,
+    "name": "Fetch the running hat",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T05:48:18Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
