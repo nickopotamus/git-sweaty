@@ -29326,5 +29326,18 @@
     "start_date_local": "2026-12-30T05:48:18Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 33181.6,
+    "elevation_gain": 305.0,
+    "id": "21530177078",
+    "moving_time": 3645.0,
+    "name": "Zwift - TrainerRoad: Fishers",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T06:05:25Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
