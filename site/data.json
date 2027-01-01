@@ -34501,7 +34501,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:14:43.954221+00:00",
+  "generated_at": "2027-01-01T21:37:38.894180+00:00",
   "other_bucket": "OtherSports",
   "repo": "nickopotamus/git-sweaty",
   "source": "strava",
@@ -34612,6 +34612,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
